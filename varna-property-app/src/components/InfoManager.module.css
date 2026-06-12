@@ -1,0 +1,391 @@
+.page {
+  display: grid;
+  gap: 22px;
+  padding-bottom: 32px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.titleBlock {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+
+.iconBox {
+  width: 64px;
+  height: 64px;
+  border-radius: 22px;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(222, 216, 204, 0.95);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.08);
+  font-size: 30px;
+  flex: 0 0 auto;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #244f43;
+  font-size: 11px;
+  font-weight: 950;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.titleBlock h2 {
+  margin: 0;
+  font-size: 54px;
+  line-height: 0.95;
+  font-weight: 950;
+  letter-spacing: -0.055em;
+  color: #0f172a;
+}
+
+.titleBlock p {
+  margin: 10px 0 0;
+  color: #6c746f;
+  font-size: 15px;
+}
+
+.topActions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.datePill,
+.whiteButton,
+.greenButton {
+  min-height: 46px;
+  border-radius: 16px;
+  padding: 0 18px;
+  border: 0;
+  font-size: 14px;
+  font-weight: 950;
+  white-space: nowrap;
+}
+
+.datePill,
+.whiteButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #111827;
+  border: 1px solid rgba(222, 216, 204, 0.95);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.04);
+}
+
+.greenButton {
+  background: linear-gradient(135deg, #1f5c45, #123d30);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 16px 34px rgba(31, 92, 69, 0.22);
+}
+
+.whiteButton {
+  cursor: pointer;
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 18px;
+  align-items: center;
+  padding: 18px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(222, 216, 204, 0.95);
+  box-shadow: 0 14px 40px rgba(15, 23, 42, 0.055);
+}
+
+.searchBox {
+  min-height: 54px;
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  align-items: center;
+  padding: 0 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(222, 216, 204, 0.95);
+}
+
+.searchBox span {
+  color: #6c746f;
+  font-size: 24px;
+}
+
+.searchBox input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 800;
+  color: #17201c;
+}
+
+.toolbarActions {
+  display: flex;
+  gap: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.panel {
+  padding: 24px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(222, 216, 204, 0.95);
+  box-shadow:
+    0 18px 50px rgba(15, 23, 42, 0.055),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.panelHead {
+  display: grid;
+  grid-template-columns: 52px 1fr auto;
+  gap: 14px;
+  align-items: start;
+  margin-bottom: 22px;
+}
+
+.panelIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  background: #edf4e9;
+  font-size: 24px;
+}
+
+.panelHead h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 950;
+  letter-spacing: -0.035em;
+  color: #111827;
+}
+
+.panelHead p {
+  margin: 6px 0 0;
+  color: #6c746f;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.countPill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #eef1e9;
+  color: #315b49;
+  font-size: 12px;
+  font-weight: 950;
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+}
+
+.empty {
+  min-height: 120px;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  border-radius: 22px;
+  border: 1.5px dashed rgba(36, 79, 67, 0.22);
+  background:
+    radial-gradient(circle at center, rgba(36, 79, 67, 0.045), transparent 38%),
+    rgba(255, 255, 255, 0.56);
+  color: #6c746f;
+  font-size: 14px;
+  font-weight: 850;
+  text-align: center;
+}
+
+.contactRow,
+.infoRow {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 14px;
+  align-items: start;
+  padding: 16px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #ffffff, #f9f7f2);
+  border: 1px solid rgba(222, 216, 204, 0.9);
+}
+
+.infoRow {
+  grid-template-columns: 1fr auto;
+}
+
+.avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 17px;
+  display: grid;
+  place-items: center;
+  background: #dfece6;
+  color: #244f43;
+  font-weight: 950;
+}
+
+.contactContent {
+  min-width: 0;
+}
+
+.contactRow strong,
+.infoRow strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 950;
+  color: #111827;
+}
+
+.contactRow span,
+.contactRow p,
+.infoRow p {
+  color: #6c746f;
+  font-size: 13px;
+}
+
+.contactRow span {
+  display: block;
+  margin-top: 3px;
+}
+
+.contactRow p,
+.infoRow p {
+  margin: 9px 0 0;
+  line-height: 1.35;
+}
+
+.miniDetails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 9px;
+}
+
+.miniDetails small {
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: #f1ece2;
+  color: #17201c;
+  font-weight: 850;
+}
+
+.categoryPill {
+  display: inline-flex;
+  width: fit-content;
+  margin-bottom: 8px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #dfece6;
+  color: #244f43;
+  font-size: 11px;
+  font-weight: 950;
+}
+
+.infoRow em {
+  display: block;
+  margin-top: 6px;
+  font-style: normal;
+  color: #244f43;
+  font-weight: 950;
+}
+
+.rowActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.editButton,
+.deleteButton {
+  border: 0;
+  border-radius: 12px;
+  padding: 8px 10px;
+  font-size: 12px;
+  font-weight: 950;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.editButton {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+.deleteButton {
+  background: #f4ded8;
+  color: #9c3b2e;
+}
+
+@media (max-width: 1150px) {
+  .grid,
+  .toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    flex-direction: column;
+  }
+
+  .toolbarActions,
+  .topActions {
+    width: 100%;
+  }
+
+  .toolbarActions button,
+  .topActions button {
+    flex: 1;
+  }
+}
+
+@media (max-width: 720px) {
+  .titleBlock {
+    align-items: flex-start;
+  }
+
+  .titleBlock h2 {
+    font-size: 38px;
+  }
+
+  .panelHead {
+    grid-template-columns: 46px 1fr;
+  }
+
+  .countPill {
+    grid-column: 1 / -1;
+    width: fit-content;
+  }
+
+  .contactRow,
+  .infoRow {
+    grid-template-columns: 1fr;
+  }
+
+  .rowActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .editButton,
+  .deleteButton {
+    width: 100%;
+  }
+}

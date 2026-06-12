@@ -1,0 +1,85 @@
+:root{
+  --bg:#f4f1ea;
+  --panel:#ffffff;
+  --muted:#6c746f;
+  --line:#ded8cc;
+  --green:#244f43;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:#17201c;font-family:Arial,Helvetica,sans-serif}
+
+.app-shell{min-height:100vh;display:grid;grid-template-columns:285px 1fr}
+.content{padding:28px}
+
+/* Panels */
+.panel, .info-card{background:var(--panel);border:1px solid rgba(222,216,204,0.9);border-radius:18px;padding:16px}
+
+/* Panel header used in cards */
+.panel-header-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.panel-header-row .section-title h4{margin:0;font-size:16px}
+.panel-header-row .section-title p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.header-actions .primary-button{padding:8px 12px;border-radius:12px;font-weight:700}
+
+/* Make info-cards visually match the mock */
+.info-card{background:linear-gradient(180deg, #fff, #fbfaf8);border-radius:16px;padding:14px;border:1px solid rgba(222,216,204,0.9);box-shadow:0 8px 30px rgba(23,32,28,0.04)}
+
+/* Slightly reduce font weight for secondary text */
+.info-card small, .info-card p{color:var(--muted);font-weight:600}
+
+/* Compact list visuals */
+.compact-list-row{padding:10px 12px;border-bottom:1px solid rgba(222,216,204,0.55);align-items:center}
+.compact-list-row .avatar{flex:0 0 auto}
+.contact-meta{display:block}
+.contact-line strong{font-weight:800}
+
+/* Ensure kebab menu doesn't overflow */
+.kebab-menu{z-index:40}
+
+/* Right column subtle panels */
+.payment-item strong{display:block;font-size:15px}
+.payment-item small{display:block;color:var(--muted)}
+
+/* Make action buttons minimal */
+.small-action, .secondary-button{background:transparent;border:1px solid rgba(222,216,204,0.6);color:var(--muted);padding:8px 10px;border-radius:10px}
+
+.info-grid{display:grid;grid-template-columns:1fr 420px;gap:20px}
+
+.section-title h3{margin:0 0 8px 0}
+.section-title p{margin:0;color:var(--muted)}
+
+/* Contacts column */
+.header-actions{display:flex;align-items:center}
+.primary-button{background:var(--green);color:#fff;border:0;border-radius:12px;padding:8px 12px;cursor:pointer}
+
+.contacts-controls{display:flex;gap:8px;margin-bottom:10px}
+.search-input, .filter-select{padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:#fff}
+.search-input{flex:1}
+
+.list{display:block}
+.compact-list-row{display:flex;align-items:flex-start;gap:12px;padding:12px;border-bottom:1px solid rgba(222,216,204,0.6)}
+.compact-list-row:last-child{border-bottom:none}
+
+.contact-left{display:flex;gap:12px;align-items:flex-start;flex:1;min-width:0}
+.avatar{width:36px;height:36px;border-radius:999px;display:grid;place-items:center;background:rgba(36,79,67,0.08);color:var(--green);font-weight:800}
+.contact-meta{flex:1;min-width:0}
+.contact-line{display:flex;align-items:center;gap:8px}
+.contact-line strong{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta-pills{display:inline-flex}
+.pill{padding:6px 10px;border-radius:999px;background:#fff;border:1px solid rgba(23,32,28,0.06);color:var(--green);font-weight:700;font-size:12px}
+.contact-notes{display:block;color:var(--muted);font-size:13px;margin-top:6px}
+
+.contact-right{flex:0 0 140px;display:flex;align-items:center;justify-content:flex-end;gap:8px}
+.contact-phone{color:var(--muted);font-weight:700;white-space:nowrap;max-width:120px;overflow:hidden;text-overflow:ellipsis;text-align:right}
+.kebab{border:0;background:transparent;font-size:18px;color:var(--muted);cursor:pointer;padding:6px}
+.kebab-menu{position:absolute;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,0.08);overflow:hidden}
+.kebab-menu .menu-item{display:block;padding:8px 12px;border:0;background:transparent;text-align:left;width:100%;cursor:pointer}
+.kebab-menu .menu-item:hover{background:rgba(249,247,242,0.95)}
+
+/* Payments */
+.payment-item{display:flex;align-items:center;gap:12px;padding:12px;border-bottom:1px solid rgba(222,216,204,0.6)}
+.payment-left{display:flex;gap:12px;align-items:center;cursor:pointer}
+.payment-icon{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(36,79,67,0.06)}
+.payment-actions{position:relative}
+
+/* Responsive */
+@media (max-width:1000px){.info-grid{grid-template-columns:1fr}}

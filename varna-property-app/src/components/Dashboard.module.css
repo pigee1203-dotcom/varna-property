@@ -1,0 +1,1179 @@
+.dashboardPage {
+  display: grid;
+  gap: 22px;
+}
+
+/* KPI TOP CARDS */
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.kpiCard {
+  min-height: 104px;
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 14px;
+  align-items: center;
+  padding: 18px;
+  border-radius: 26px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(222, 216, 204, 0.86);
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.05);
+}
+
+.kpiIcon {
+  width: 58px;
+  height: 58px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+}
+
+.purple {
+  background: #efe7ff;
+}
+
+.orange {
+  background: #fff0d8;
+}
+
+.blue {
+  background: #e8f2ff;
+}
+
+.lilac {
+  background: #f5eaff;
+}
+
+.kpiCard span {
+  display: block;
+  color: #111827;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.kpiCard strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 22px;
+  font-weight: 950;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.kpiCard small {
+  display: block;
+  margin-top: 5px;
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+/* MAIN DASHBOARD GRID */
+
+.overviewGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+
+  align-items: start;
+  grid-auto-rows: auto;
+}
+
+.panel {
+  padding: 24px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(222, 216, 204, 0.86);
+  box-shadow: 0 16px 42px rgba(15, 23, 42, 0.055);
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.panelTitle {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.panelTitleIcon {
+  width: 54px;
+  height: 54px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  background: #edf4e9;
+  font-size: 24px;
+  flex: 0 0 auto;
+}
+
+.panelTitle h3 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 950;
+  letter-spacing: -0.04em;
+  color: #0f172a;
+}
+
+.panelTitle p {
+  margin: 5px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.openButton {
+  min-height: 46px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #1f5c45, #123d30);
+  color: white;
+  font-size: 14px;
+  font-weight: 950;
+  cursor: pointer;
+  box-shadow: 0 12px 28px rgba(31, 92, 69, 0.18);
+}
+
+/* OWNER BALANCES */
+
+.ownerList {
+  display: grid;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.ownerRow {
+  width: 100%;
+  min-height: 70px;
+  display: grid;
+  grid-template-columns: 50px 1fr auto 18px;
+  gap: 14px;
+  align-items: center;
+  padding: 12px 16px;
+  border-radius: 20px;
+  border: 1px solid rgba(222, 216, 204, 0.88);
+  background: linear-gradient(135deg, #ffffff, #faf8f3);
+  cursor: pointer;
+  text-align: left;
+}
+
+.ownerRow:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.055);
+}
+
+.ownerAvatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
+  background: #dff3e6;
+  color: #176845;
+  font-size: 16px;
+  font-weight: 950;
+}
+
+.ownerRow strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 950;
+  color: #111827;
+}
+
+.ownerRow span {
+  display: block;
+  margin-top: 3px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.ownerRow em {
+  font-style: normal;
+  font-size: 15px;
+  font-weight: 950;
+  color: #0f5e3f;
+  white-space: nowrap;
+}
+
+.ownerRow b {
+  font-size: 24px;
+  color: #0f172a;
+}
+
+/* INFO CONTACTS PREVIEW */
+
+.quickStats {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(222, 216, 204, 0.86);
+}
+
+.quickStats > div {
+  min-height: 120px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 5px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.72);
+  border-right: 1px solid rgba(222, 216, 204, 0.78);
+}
+
+.quickStats > div:last-child {
+  border-right: 0;
+}
+
+.quickIcon {
+  width: 54px;
+  height: 54px;
+  border-radius: 20px;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+}
+
+.quickStats strong {
+  font-size: 26px;
+  font-weight: 950;
+  line-height: 1;
+  color: #0f172a;
+}
+
+.quickStats span {
+  font-size: 13px;
+  font-weight: 900;
+  color: #111827;
+}
+
+.quickStats small {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+/* RECENT INFOS */
+
+.recentBox {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 22px;
+  border: 1px solid rgba(222, 216, 204, 0.82);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.recentHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.recentHeader h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 950;
+  color: #111827;
+}
+
+.recentHeader button {
+  border: 0;
+  background: transparent;
+  color: #0f5e3f;
+  font-weight: 950;
+  cursor: pointer;
+}
+
+.recentColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.columnLabel {
+  margin: 0 0 10px;
+  font-size: 11px;
+  font-weight: 950;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+}
+
+.recentRow {
+  min-height: 50px;
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 9px;
+}
+
+.recentAvatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  font-size: 14px;
+  font-weight: 950;
+}
+
+.recentPurple {
+  background: #efe7ff;
+  color: #5b35a5;
+}
+
+.recentBlue {
+  background: #e8f2ff;
+  color: #185fa8;
+}
+
+.recentRow strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 950;
+  color: #111827;
+}
+
+.recentRow span {
+  display: block;
+  margin-top: 2px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+/* PAYMENTS TABLE */
+
+.paymentPanel {
+  display: grid;
+  gap: 18px;
+}
+
+.paymentTable {
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(222, 216, 204, 0.86);
+  background: white;
+}
+
+.paymentHead,
+.paymentRow {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr 1fr 1fr 30px;
+  gap: 14px;
+  align-items: center;
+  padding: 16px 18px;
+}
+
+.paymentHead {
+  background: #f8f6f1;
+  color: #6b7280;
+  font-size: 11px;
+  font-weight: 950;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.paymentRow {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid rgba(222, 216, 204, 0.68);
+  background: white;
+  text-align: left;
+  cursor: pointer;
+}
+
+.paymentRow:hover {
+  background: #fbfaf6;
+}
+
+.paymentRow strong {
+  display: block;
+  font-size: 14px;
+  color: #111827;
+}
+
+.paymentRow small {
+  display: block;
+  margin-top: 3px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.paymentRow em {
+  width: fit-content;
+  padding: 7px 10px;
+  border-radius: 12px;
+  background: #ede9fe;
+  color: #4c1d95;
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 950;
+}
+
+.paymentRow b {
+  width: fit-content;
+  padding: 7px 10px;
+  border-radius: 12px;
+  background: #ffe7bf;
+  color: #7a4b12;
+  font-size: 12px;
+}
+
+.paymentRow i {
+  font-style: normal;
+  font-size: 24px;
+}
+
+.emptyPaymentRow {
+  padding: 18px 20px;
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 800;
+  background: white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+  .kpiGrid,
+  .overviewGrid,
+  .quickStats,
+  .recentColumns {
+    grid-template-columns: 1fr;
+  }
+
+  .paymentHead {
+    display: none;
+  }
+
+  .paymentRow {
+    grid-template-columns: 1fr;
+  }
+}
+.activityList {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.activityRow {
+  min-height: 60px;
+  display: grid;
+  grid-template-columns: 46px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #ffffff, #faf8f3);
+  border: 1px solid rgba(222,216,204,0.88);
+}
+
+.activityIcon {
+  width: 46px;
+  height: 46px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  background: #edf4e9;
+  font-size: 22px;
+}
+
+.activityRow strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 950;
+  color: #111827;
+}
+
+.activityRow span {
+  display: block;
+  margin-top: 4px;
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.activityRow small {
+  color: #6b7280;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.summaryPanel {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+  margin-bottom: 6px;
+}
+
+.summaryPanel > div {
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 20px;
+  border-radius: 24px;
+  background: rgba(255,255,255,0.92);
+  border: 1px solid rgba(222,216,204,0.88);
+  box-shadow: 0 12px 32px rgba(15,23,42,0.045);
+}
+
+.summaryPanel strong {
+  display: block;
+  font-size: 28px;
+  line-height: 1;
+  font-weight: 950;
+  color: #0f172a;
+  letter-spacing: -0.04em;
+}
+
+.summaryPanel span {
+  display: block;
+  color: #6b7280;
+  font-size: 13px;
+  font-weight: 850;
+}
+
+@media (max-width: 1200px) {
+  .summaryPanel {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .summaryPanel {
+    grid-template-columns: 1fr;
+  }
+}
+/* COMPACT DASHBOARD OVERRIDE */
+
+.dashboardPage {
+  gap: 14px;
+}
+
+.kpiGrid {
+  gap: 12px;
+}
+
+.kpiCard {
+  min-height: 78px;
+  grid-template-columns: 46px 1fr;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 20px;
+}
+
+.kpiIcon {
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+  font-size: 22px;
+}
+
+.kpiCard span {
+  font-size: 12px;
+}
+
+.kpiCard strong {
+  margin-top: 4px;
+  font-size: 22px;
+}
+
+.kpiCard small {
+  margin-top: 4px;
+  font-size: 11px;
+}
+
+.overviewGrid {
+  gap: 14px;
+}
+
+.panel {
+  padding: 16px;
+  border-radius: 24px;
+}
+
+.panelHeader {
+  gap: 12px;
+}
+
+.panelTitle {
+  gap: 12px;
+}
+
+.panelTitleIcon {
+  width: 46px;
+  height: 46px;
+  border-radius: 16px;
+  font-size: 22px;
+}
+
+.panelTitle h3 {
+  font-size: 22px;
+}
+
+.panelTitle p {
+  font-size: 12px;
+}
+
+.openButton {
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 14px;
+  font-size: 13px;
+}
+
+.ownerList {
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.ownerRow {
+  min-height: 58px;
+  grid-template-columns: 42px 1fr auto 16px;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 18px;
+}
+
+.ownerAvatar {
+  width: 42px;
+  height: 42px;
+  font-size: 14px;
+}
+
+.ownerRow strong {
+  font-size: 14px;
+}
+
+.ownerRow span {
+  margin-top: 2px;
+  font-size: 11px;
+}
+
+.ownerRow em {
+  font-size: 14px;
+}
+
+.ownerRow b {
+  font-size: 22px;
+}
+
+.quickStats {
+  margin-top: 16px;
+  border-radius: 18px;
+}
+
+.quickStats > div {
+  min-height: 96px;
+  padding: 12px;
+}
+
+.quickIcon {
+  width: 42px;
+  height: 42px;
+  border-radius: 15px;
+  font-size: 20px;
+}
+
+.quickStats strong {
+  font-size: 24px;
+}
+
+.quickStats span {
+  font-size: 12px;
+}
+
+.quickStats small {
+  font-size: 11px;
+}
+
+.recentBox {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 18px;
+}
+
+.recentHeader h4 {
+  font-size: 17px;
+}
+
+.recentColumns {
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.recentRow {
+  min-height: 42px;
+  grid-template-columns: 36px 1fr;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.recentAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 13px;
+  font-size: 13px;
+}
+
+.paymentPanel {
+  gap: 12px;
+}
+
+.paymentTable {
+  border-radius: 18px;
+}
+
+.paymentHead,
+.paymentRow {
+  padding: 12px 14px;
+  gap: 10px;
+}
+
+.paymentRow strong {
+  font-size: 13px;
+}
+
+.paymentRow small {
+  font-size: 11px;
+}
+
+.paymentRow em,
+.paymentRow b {
+  padding: 6px 9px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.paymentRow i {
+  font-size: 20px;
+}
+
+.activityList {
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.activityRow {
+  min-height: 48px;
+  grid-template-columns: 36px 1fr auto;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 15px;
+}
+
+.activityIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 13px;
+  font-size: 18px;
+}
+
+.activityRow strong {
+  font-size: 13px;
+}
+
+.activityRow span,
+.activityRow small {
+  font-size: 11px;
+}
+
+.alertPanel,
+.summaryPanel {
+  gap: 10px;
+}
+
+.alertCard,
+.summaryPanel > div {
+  min-height: 74px;
+  padding: 12px 14px;
+  border-radius: 18px;
+}
+
+.summaryPanel strong {
+  font-size: 22px;
+}
+
+.summaryPanel span,
+.alertCard span {
+  font-size: 11px;
+}
+.alertPanel {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+}
+
+.alertCard {
+  min-height: 54px;
+  padding: 10px 14px;
+  border-radius: 16px;
+  background: #fff7df;
+  border: 1px solid #ecd49b;
+  display: grid;
+  align-content: center;
+  gap: 3px;
+}
+
+.alertCard strong {
+  font-size: 13px;
+  font-weight: 950;
+  color: #111827;
+}
+
+.alertCard span {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.danger {
+  background: #f4ded8;
+  border-color: #e6b8ad;
+}
+
+.warning {
+  background: #fff7df;
+  border-color: #ecd49b;
+}
+
+.success {
+  background: #dff3e6;
+  border-color: #b8dec5;
+}
+.summaryPanel > button,
+.summaryActionCard {
+  min-height: 74px;
+  padding: 12px 14px;
+  border-radius: 18px;
+  border: 1px solid rgba(222,216,204,0.86);
+  background: rgba(255,255,255,0.9);
+  text-align: left;
+  cursor: pointer;
+}
+
+.summaryActionCard strong {
+  display: block;
+  font-size: 22px;
+  font-weight: 950;
+  color: #0f172a;
+}
+
+.summaryActionCard span {
+  display: block;
+  margin-top: 5px;
+  color: #6b7280;
+  font-size: 11px;
+  font-weight: 850;
+}
+
+.lateCard {
+  background: #f4ded8;
+  border-color: #e6b8ad;
+}
+
+.lateCard strong,
+.lateCard span {
+  color: #9c3b2e;
+}
+/* COMPACT OVERVIEW PANELS */
+
+.overviewGrid {
+  align-items: start;
+}
+
+.overviewGrid .panel {
+  height: fit-content;
+  padding: 14px;
+  border-radius: 20px;
+}
+
+.panelHeader {
+  align-items: center;
+  gap: 10px;
+}
+
+.panelTitle {
+  gap: 10px;
+}
+
+.panelTitleIcon {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  font-size: 20px;
+  flex: 0 0 auto;
+}
+
+.panelTitle h3 {
+  font-size: 20px;
+  line-height: 1.05;
+}
+
+.panelTitle p {
+  margin-top: 4px;
+  font-size: 11px;
+  line-height: 1.25;
+}
+
+/* Balances des copropriétaires */
+
+.ownerList {
+  margin-top: 12px;
+  gap: 8px;
+}
+
+.ownerRow {
+  min-height: 52px;
+  grid-template-columns: 38px 1fr auto 14px;
+  gap: 9px;
+  padding: 8px 10px;
+  border-radius: 16px;
+}
+
+.ownerAvatar {
+  width: 38px;
+  height: 38px;
+  font-size: 13px;
+}
+
+.ownerRow strong {
+  font-size: 13px;
+  line-height: 1.1;
+}
+
+.ownerRow span {
+  margin-top: 2px;
+  font-size: 10.5px;
+}
+
+.ownerRow em {
+  font-size: 13px;
+}
+
+.ownerRow b {
+  font-size: 18px;
+}
+
+/* Infos & contacts */
+
+.openButton {
+  min-height: 34px;
+  padding: 0 12px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.quickStats {
+  margin-top: 12px;
+  grid-template-columns: repeat(3, 1fr);
+  border-radius: 16px;
+}
+
+.quickStats > div {
+  min-height: 72px;
+  padding: 8px;
+  gap: 3px;
+}
+
+.quickIcon {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.quickStats strong {
+  font-size: 19px;
+}
+
+.quickStats span {
+  font-size: 11px;
+}
+
+.quickStats small {
+  font-size: 10px;
+}
+
+/* Empêche les blocs de s’étirer inutilement */
+
+.overviewGrid > section {
+  align-self: start;
+}
+/* COMPACT ACTIVITY CENTER */
+
+.activityPanel {
+  height: fit-content !important;
+  min-height: 0 !important;
+  align-self: start !important;
+}
+
+.activityList {
+  margin-top: 10px;
+  gap: 6px;
+}
+
+.activityRow {
+  min-height: 44px;
+  grid-template-columns: 34px 1fr auto;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: 14px;
+}
+
+.activityIcon {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  font-size: 15px;
+  flex: 0 0 auto;
+}
+
+.activityRow strong {
+  font-size: 12.5px;
+  line-height: 1.1;
+}
+
+.activityRow span {
+  margin-top: 2px;
+  font-size: 10.5px;
+  line-height: 1.2;
+}
+
+.activityRow small {
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+/* réduit l’espace interne inutile */
+
+.activityContent {
+  gap: 2px;
+}
+
+/* empêche les rangées gigantesques */
+
+.activityRow > div {
+  min-width: 0;
+}
+
+/* coupe proprement les textes longs */
+
+.activityRow strong,
+.activityRow span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* REMOVE EMPTY SPACE IN ACTIVITY CENTER */
+
+.activityPanel {
+  height: auto !important;
+  min-height: 0 !important;
+  align-self: start !important;
+}
+
+.activityList {
+  margin-top: 8px !important;
+  gap: 6px !important;
+}
+
+.activityRow {
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 6px 10px !important;
+}
+
+.overviewGrid {
+  align-items: start !important;
+}
+
+.overviewGrid > * {
+  min-height: 0 !important;
+  height: fit-content !important;
+  align-self: start !important;
+}
+/* ACTIVITY CENTER — COMPACT CARD GRID */
+
+.activityList {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+  margin-top: 8px !important;
+}
+
+.activityRow {
+  min-height: 58px !important;
+  display: grid !important;
+  grid-template-columns: 32px 1fr !important;
+  grid-template-areas:
+    "icon text"
+    "icon date" !important;
+  gap: 2px 8px !important;
+  padding: 8px 10px !important;
+  border-radius: 14px !important;
+}
+
+.activityIcon {
+  grid-area: icon !important;
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 11px !important;
+  font-size: 15px !important;
+}
+
+.activityRow > div:nth-child(2) {
+  grid-area: text !important;
+  min-width: 0 !important;
+}
+
+.activityRow strong {
+  font-size: 12px !important;
+  line-height: 1.1 !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+.activityRow span {
+  margin-top: 2px !important;
+  font-size: 10.5px !important;
+  line-height: 1.1 !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+.activityRow small {
+  grid-area: date !important;
+  font-size: 10px !important;
+  white-space: nowrap !important;
+  color: #6b7280 !important;
+}
+
+@media (max-width: 1300px) {
+  .activityList {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 800px) {
+  .activityList {
+    grid-template-columns: 1fr !important;
+  }
+}
